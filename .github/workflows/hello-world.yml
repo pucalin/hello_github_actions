@@ -1,1 +1,10 @@
-# This file defines a GitHub Actions workflow.
+name: Hello World
+
+on: push
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print Hello World
+        run: echo "Hello, World!"
